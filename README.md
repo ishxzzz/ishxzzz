@@ -6,7 +6,7 @@
   <img src="./dark.svg" alt="Animated terminal profile for Ishani (ishxzzz), a third-year BCA student in Kolkata focused on generative AI, machine learning, deep learning, MLOps and data science, with a dithered portrait." width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./content-dark.svg">
@@ -14,7 +14,7 @@
   <img src="./content-dark.svg" alt="About Ishani, a third-year BCA student in Kolkata: focus areas, four selected projects (ChildGuard, CrossHate, face detection, image classifier) and her tools (Python, TensorFlow, Keras, OpenCV, CUDA, DirectML, Git)." width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <h2 align="center">signals</h2>
 
