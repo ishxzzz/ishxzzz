@@ -22,12 +22,10 @@
 
 <img src="./langs-dark.svg#gh-dark-mode-only" alt="Most used languages across the public repos of ishxzzz." width="100%">
 <img src="./langs-light.svg#gh-light-mode-only" alt="Most used languages across the public repos of ishxzzz." width="100%">
-
+<!--
 <br>
-
 <img src="./live-dark.svg#gh-dark-mode-only" alt="Contribution calendar and recent commits for ishxzzz, refreshed every 30 minutes." width="100%">
 <img src="./live-light.svg#gh-light-mode-only" alt="Contribution calendar and recent commits for ishxzzz, refreshed every 30 minutes." width="100%">
-
 <br>
 
 </div>
